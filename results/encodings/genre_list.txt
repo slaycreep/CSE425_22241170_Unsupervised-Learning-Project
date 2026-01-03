@@ -1,0 +1,12 @@
+Blues
+Country
+Electronic
+Folk
+Hip-Hop
+Indie
+Jazz
+Metal
+Pop
+RNB
+Reggae
+Rock
