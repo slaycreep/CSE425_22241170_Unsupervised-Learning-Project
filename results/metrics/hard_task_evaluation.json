@@ -1,0 +1,57 @@
+{
+  "Beta-VAE K-Means": {
+    "n_clusters": 3,
+    "n_noise": 0,
+    "noise_percentage": 0.0,
+    "status": "valid",
+    "silhouette": 0.33162641525268555,
+    "davies_bouldin": 1.2908569636607334,
+    "ari": 0.0038720381621496257,
+    "nmi": 0.03256639261488381,
+    "purity": 0.26774001192605845
+  },
+  "CNN-VAE K-Means": {
+    "n_clusters": 3,
+    "n_noise": 0,
+    "noise_percentage": 0.0,
+    "status": "valid",
+    "silhouette": 0.5501244068145752,
+    "davies_bouldin": 0.5500026562150985,
+    "ari": 0.010159750741257027,
+    "nmi": 0.02338370769666241,
+    "purity": 0.26774001192605845
+  },
+  "Autoencoder K-Means": {
+    "n_clusters": 3,
+    "n_noise": 0,
+    "noise_percentage": 0.0,
+    "status": "valid",
+    "silhouette": 0.48734182119369507,
+    "davies_bouldin": 1.3444192056120758,
+    "ari": 0.011027224214172229,
+    "nmi": 0.08115788985353702,
+    "purity": 0.26774001192605845
+  },
+  "Spectral Clustering": {
+    "n_clusters": 3,
+    "n_noise": 0,
+    "noise_percentage": 0.0,
+    "status": "valid",
+    "silhouette": -0.008065341413235554,
+    "davies_bouldin": 1.497847011309409,
+    "ari": -0.0026671852787098897,
+    "nmi": 0.010828429378040703,
+    "purity": 0.27072152653548004
+  },
+  "PCA K-Means": {
+    "n_clusters": 3,
+    "n_noise": 0,
+    "noise_percentage": 0.0,
+    "status": "valid",
+    "silhouette": 0.5317624142700239,
+    "davies_bouldin": 0.4866390393160977,
+    "ari": 0.0010051542961703561,
+    "nmi": 0.01647558537727073,
+    "purity": 0.27698270721526536
+  }
+}

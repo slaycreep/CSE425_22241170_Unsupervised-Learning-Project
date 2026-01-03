@@ -1,0 +1,14 @@
+{
+  "Blues": 0,
+  "Country": 1,
+  "Electronic": 2,
+  "Folk": 3,
+  "Hip-Hop": 4,
+  "Indie": 5,
+  "Jazz": 6,
+  "Metal": 7,
+  "Pop": 8,
+  "RNB": 9,
+  "Reggae": 10,
+  "Rock": 11
+}
