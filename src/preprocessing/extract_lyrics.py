@@ -34,7 +34,7 @@ def load_all_lyrics():
         if metadata_path.exists():
             lyrics = extract_lyrics_from_metadata(metadata_path)
             all_lyrics.update(lyrics)
-            print(f"✓ Loaded {len(lyrics)} lyrics from groups/{lang}")
+            print(f"Loaded {len(lyrics)} lyrics from groups/{lang}")
     
     # Load from 'pure' folder
     for lang in languages:
@@ -42,7 +42,7 @@ def load_all_lyrics():
         if metadata_path.exists():
             lyrics = extract_lyrics_from_metadata(metadata_path)
             all_lyrics.update(lyrics)
-            print(f"✓ Loaded {len(lyrics)} lyrics from pure/{lang}")
+            print(f"Loaded {len(lyrics)} lyrics from pure/{lang}")
     
     return all_lyrics
 
@@ -79,3 +79,4 @@ if __name__ == "__main__":
     
     print(f"Saved lyrics embeddings: {embeddings.shape}")
     print(f"Saved file mapping with {len(file_names)} files")
+
